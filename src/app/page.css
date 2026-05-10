@@ -1,0 +1,10 @@
+.viewport-wrapper {
+  display: block;
+  height: 100vh;
+  width: 100vw;
+}
+.viewport {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
